@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "Updated Learn Node.js",
+    "content": "I am learning Node.js HTTP APIs",
+    "createdAt": "2026-08-23T17:48:21.653Z",
+    "updatedAt": "2026-08-23T18:55:47.483Z"
+  },
+  {
+    "id": 2,
+    "title": "Updated Note - Learn MongoDB",
+    "content": "I updated my second note from Node CLI to MongoDB",
+    "createdAt": "2026-08-23T17:59:38.693Z",
+    "updatedAt": "2026-08-23T18:07:13.108Z"
+  },
+  {
+    "id": 3,
+    "title": "EventEmitter Test",
+    "content": "Testing note events",
+    "createdAt": "2026-08-23T19:21:53.787Z"
+  }
+]
